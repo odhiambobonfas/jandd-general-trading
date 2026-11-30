@@ -6,7 +6,7 @@ The website uses local content and runs without a backend. Content is managed in
 
 ## Features
 
-- Responsive home, about, services, team, insights, and contact pages
+- Responsive home, about, services, insights, and contact pages
 - Import & export, wholesale distribution, procurement, logistics, commodity trading, and construction material service sections
 - Trading-focused imagery, logo, and service icons
 - Recent projects section with completed work for DPOC and Juba International Airport
@@ -46,14 +46,13 @@ jandd-general-trading/
 │   ├── favicon.ico
 │   └── images/
 │       ├── hero/
-│       ├── team/
+│       ├── authors/
 │       ├── blog/
 │       └── icons/
 ├── src/
 │   ├── components/
 │   ├── data/
 │   │   ├── services.js
-│   │   ├── team.js
 │   │   ├── blogPosts.js
 │   ├── pages/
 │   ├── router/
@@ -67,7 +66,6 @@ jandd-general-trading/
 | What | File |
 | --- | --- |
 | Services | `src/data/services.js` |
-| Team members | `src/data/team.js` |
 | Articles / insights | `src/data/blogPosts.js` |
 | Recent projects | `src/data/projects.js` |
 | Home page copy | `src/pages/Home/Home.jsx` |
@@ -82,10 +80,8 @@ The site currently uses these values:
 - **Email:** info@janddgeneral.com
 - **Phone:** +211 XXX XXX XXX (placeholder)
 - **Address:** Juba, South Sudan (city-level placeholder)
-- **Team names and photos:** placeholder profiles with initials avatars
 - **Statistics:** placeholder figures (10+ years, 500+ deliveries, 200+ clients)
 
-Replace the phone number, address, team profiles, social links, and statistics with the client's real details before launch.
 
 ## Setting Up info@janddgeneral.com
 

@@ -50,7 +50,7 @@ function Home() {
               <p>Get competitive pricing on bulk orders and corporate supply contracts</p>
               <span className="action-link">Contact Us →</span>
             </Link>
-            <Link to="/team" className="quick-action-card">
+            <Link to="/contact" className="quick-action-card">
               <div className="quick-action-top">
                 <div className="action-number">03</div>
                 <div className="action-icon-box">
@@ -65,7 +65,7 @@ function Home() {
               <h3>Partner With</h3>
               <h4>Trusted Experts</h4>
               <p>Work with J&amp;D General Trading for dependable supply and delivery</p>
-              <span className="action-link">Meet The Team →</span>
+              <span className="action-link">Contact Us →</span>
             </Link>
           </div>
         </div>
@@ -124,34 +124,6 @@ function Home() {
       </section>
 
       <RecentProjects />
-
-      {/* Team Section */}
-      <section className="section team-home-section">
-        <div className="container">
-          <div className="team-home-grid">
-            <div className="team-home-content">
-              <span className="section-label">Our Team</span>
-              <h2>Expert Team</h2>
-              <div className="divider"></div>
-              <p>
-                Meet the J&amp;D team, a group of experienced trading, procurement, and logistics 
-                professionals. We work closely with suppliers, retailers, contractors, NGOs, and 
-                government agencies to deliver the right products at the right time.
-              </p>
-              <p>
-                From sourcing and quality checks to customs coordination and last-mile delivery, 
-                our team manages the details so your operations keep moving.
-              </p>
-              <Link to="/team">
-                <Button>Meet Our Team</Button>
-              </Link>
-            </div>
-            <div className="team-home-image">
-              <img src="/images/hero/team-trading.jpg" alt="J&D General Trading team" />
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Why Choose Us Section */}
       <section className="section why-choose-section">

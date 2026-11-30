@@ -46,9 +46,6 @@ function Navbar() {
               <NavLink to="/services" onClick={closeMenu}>Services</NavLink>
             </li>
             <li>
-              <NavLink to="/team" onClick={closeMenu}>Our Team</NavLink>
-            </li>
-            <li>
               <NavLink to="/blog" onClick={closeMenu}>Insights</NavLink>
             </li>
             <li>

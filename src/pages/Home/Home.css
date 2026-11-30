@@ -214,57 +214,6 @@
   background-color: #F8F8F8;
 }
 
-/* Team Home Section */
-.team-home-section {
-  background-color: white;
-}
-
-.team-home-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: center;
-}
-
-.team-home-image {
-  position: relative;
-}
-
-.team-home-image img {
-  width: 100%;
-  height: auto;
-  border-radius: 6px;
-  filter: grayscale(30%);
-}
-
-.team-home-image::after {
-  content: '';
-  position: absolute;
-  top: 1rem;
-  left: -1rem;
-  right: 1rem;
-  bottom: -1rem;
-  border: 2px solid #000000;
-  border-radius: 6px;
-  z-index: -1;
-}
-
-.team-home-content h2 {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 2.25rem;
-  color: #000000;
-  margin-bottom: 1rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-}
-
-.team-home-content p {
-  color: #555555;
-  line-height: 1.8;
-  margin-bottom: 1.25rem;
-  font-size: 0.9375rem;
-}
-
 /* Why Choose Us Section */
 .why-choose-section {
   background: #000000;
@@ -333,8 +282,7 @@
 }
 
 @media (max-width: 968px) {
-  .about-home-grid,
-  .team-home-grid {
+  .about-home-grid {
     grid-template-columns: 1fr;
     gap: 3rem;
   }
@@ -344,8 +292,7 @@
     gap: 1rem;
   }
 
-  .about-home-content h2,
-  .team-home-content h2 {
+  .about-home-content h2 {
     font-size: 1.875rem;
   }
 
@@ -361,8 +308,7 @@
 }
 
 @media (max-width: 768px) {
-  .about-home-grid,
-  .team-home-grid {
+  .about-home-grid {
     gap: 2rem;
   }
 
@@ -370,13 +316,6 @@
     top: 0.5rem;
     left: 0.5rem;
     right: -0.5rem;
-    bottom: -0.5rem;
-  }
-
-  .team-home-image::after {
-    top: 0.5rem;
-    left: -0.5rem;
-    right: 0.5rem;
     bottom: -0.5rem;
   }
 
@@ -394,8 +333,7 @@
 }
 
 @media (max-width: 480px) {
-  .about-home-grid,
-  .team-home-grid {
+  .about-home-grid {
     gap: 1.5rem;
   }
 
@@ -416,13 +354,11 @@
     font-size: 1.125rem;
   }
 
-  .about-home-content h2,
-  .team-home-content h2 {
+  .about-home-content h2 {
     font-size: 1.625rem;
   }
 
-  .about-home-content p,
-  .team-home-content p {
+  .about-home-content p {
     font-size: 0.875rem;
   }
 

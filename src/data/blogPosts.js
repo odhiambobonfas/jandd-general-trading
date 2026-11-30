@@ -12,7 +12,7 @@ export const blogPosts = [
     date: "2026-10-14",
     readTime: "5 min read",
     image: "/images/blog/import-export.jpg",
-    authorImage: "/images/team/team-1.png"
+    authorImage: "/images/authors/author-1.png"
   },
   {
     id: 2,
@@ -27,7 +27,7 @@ export const blogPosts = [
     date: "2026-09-02",
     readTime: "6 min read",
     image: "/images/blog/procurement.jpg",
-    authorImage: "/images/team/team-4.png"
+    authorImage: "/images/authors/author-4.png"
   },
   {
     id: 3,
@@ -42,7 +42,7 @@ export const blogPosts = [
     date: "2026-07-21",
     readTime: "5 min read",
     image: "/images/blog/supply-chain.jpg",
-    authorImage: "/images/team/team-3.png"
+    authorImage: "/images/authors/author-3.png"
   },
   {
     id: 4,
@@ -57,7 +57,7 @@ export const blogPosts = [
     date: "2026-06-09",
     readTime: "6 min read",
     image: "/images/blog/commodity-trading.jpg",
-    authorImage: "/images/team/team-1.png"
+    authorImage: "/images/authors/author-1.png"
   },
   {
     id: 5,
@@ -72,7 +72,7 @@ export const blogPosts = [
     date: "2026-04-18",
     readTime: "5 min read",
     image: "/images/blog/logistics.jpg",
-    authorImage: "/images/team/team-4.png"
+    authorImage: "/images/authors/author-4.png"
   },
   {
     id: 6,
@@ -87,6 +87,6 @@ export const blogPosts = [
     date: "2026-02-26",
     readTime: "5 min read",
     image: "/images/blog/construction.jpg",
-    authorImage: "/images/team/team-3.png"
+    authorImage: "/images/authors/author-3.png"
   }
 ]
