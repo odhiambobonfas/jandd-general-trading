@@ -67,10 +67,6 @@ function Footer() {
 
         <div className="footer-bottom">
           <p>&copy; {currentYear} J&amp;D General Trading Company. All Rights Reserved.</p>
-          <div className="footer-links">
-            <Link to="/privacy">Privacy Policy</Link>
-            <Link to="/terms">Terms of Service</Link>
-          </div>
         </div>
       </div>
     </footer>

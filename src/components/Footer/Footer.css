@@ -128,20 +128,6 @@
   font-size: 0.8125rem;
 }
 
-.footer-links {
-  display: flex;
-  gap: 1.5rem;
-}
-
-.footer-links a {
-  color: rgba(255, 255, 255, 0.35);
-  font-size: 0.8125rem;
-}
-
-.footer-links a:hover {
-  color: white;
-}
-
 @media (max-width: 768px) {
   .footer {
     padding: 3rem 0 1.25rem;

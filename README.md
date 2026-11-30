@@ -54,7 +54,6 @@ jandd-general-trading/
 │   │   ├── services.js
 │   │   ├── team.js
 │   │   ├── blogPosts.js
-│   │   └── testimonials.js
 │   ├── pages/
 │   ├── router/
 │   └── utils/
@@ -69,7 +68,6 @@ jandd-general-trading/
 | Services | `src/data/services.js` |
 | Team members | `src/data/team.js` |
 | Articles / insights | `src/data/blogPosts.js` |
-| Testimonials | `src/data/testimonials.js` |
 | Home page copy | `src/pages/Home/Home.jsx` |
 | About page copy | `src/pages/About/About.jsx` |
 | Contact details | `src/pages/Contact/Contact.jsx`, `src/components/Footer/Footer.jsx` |

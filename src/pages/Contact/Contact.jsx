@@ -74,7 +74,6 @@ function Contact() {
       `Name: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\n\n${formData.message}`
     )
 
-    window.location.href = `mailto:info@janddgeneral.com?subject=${subject}&body=${body}`
     setSubmitted(true)
     setFormData({
       name: '',
@@ -83,6 +82,11 @@ function Contact() {
       subject: '',
       message: ''
     })
+
+    // Open the visitor's email app after the success state renders.
+    setTimeout(() => {
+      window.location.href = `mailto:info@janddgeneral.com?subject=${subject}&body=${body}`
+    }, 100)
 
     setTimeout(() => {
       setSubmitted(false)
