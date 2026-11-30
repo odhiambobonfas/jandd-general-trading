@@ -1,0 +1,96 @@
+.service-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 3.5rem;
+}
+
+.service-intro h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.25rem;
+  color: #000000;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.service-intro p {
+  font-size: 1rem;
+  color: #666666;
+  line-height: 1.8;
+}
+
+.industries-section {
+  background: #000000;
+  color: white;
+}
+
+.industries-section .section-title h2,
+.industries-section .section-title p {
+  color: white;
+}
+
+.business-detail-content {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.business-detail-content p {
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.service-detail-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.service-detail-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.service-detail-number {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.15);
+  margin-bottom: 0.75rem;
+}
+
+.service-detail-card h3 {
+  color: white;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.1875rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.service-detail-card p {
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.7;
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 768px) {
+  .service-intro h2 {
+    font-size: 1.875rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

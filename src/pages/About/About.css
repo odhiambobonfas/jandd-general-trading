@@ -1,0 +1,190 @@
+.about-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 4rem;
+}
+
+.about-intro h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.25rem;
+  color: #000000;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.lead-text {
+  font-size: 1rem;
+  color: #666666;
+  line-height: 1.8;
+}
+
+.about-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.about-text h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #000000;
+  font-size: 1.375rem;
+  margin: 2rem 0 0.75rem;
+  font-weight: 600;
+}
+
+.about-text h3:first-child {
+  margin-top: 0;
+}
+
+.about-text p {
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+  font-size: 0.9375rem;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+}
+
+.features-list li {
+  color: #555555;
+  padding: 0.75rem 0;
+  font-size: 0.9375rem;
+  border-bottom: 1px solid #F0F0F0;
+  line-height: 1.6;
+}
+
+.features-list li:last-child {
+  border-bottom: none;
+}
+
+.features-list li strong {
+  color: #000000;
+}
+
+.about-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stats-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 6px;
+  border: 1px solid #EAEAEA;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.stat-item:last-child {
+  border-bottom: none;
+}
+
+.stat-item .stats-number {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 0.25rem;
+}
+
+.stat-item .stats-label {
+  color: #999999;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+
+.cta-card {
+  background: #000000;
+  padding: 2rem;
+  border-radius: 6px;
+  text-align: center;
+  color: white;
+}
+
+.cta-card h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: white;
+}
+
+.cta-card p {
+  margin-bottom: 1.5rem;
+  opacity: 0.7;
+  font-size: 0.9375rem;
+}
+
+.values-section {
+  background-color: #F8F8F8;
+}
+
+.value-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 6px;
+  border: 1px solid #EAEAEA;
+  transition: all 0.2s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.value-number {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #EAEAEA;
+  margin-bottom: 0.75rem;
+}
+
+.value-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #000000;
+  font-size: 1.1875rem;
+  margin-bottom: 0.75rem;
+}
+
+.value-card p {
+  color: #777777;
+  line-height: 1.7;
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 968px) {
+  .about-content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-intro h2 {
+    font-size: 1.875rem;
+  }
+
+  .about-text h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-intro {
+    margin-bottom: 2rem;
+  }
+
+  .about-intro h2 {
+    font-size: 1.625rem;
+  }
+}
