@@ -11,7 +11,7 @@ The website uses local content and runs without a backend. Content is managed in
 - Trading-focused imagery, logo, and service icons
 - Recent projects section with completed work for DPOC and Juba International Airport
 - Local article/blog system with categories and related posts
-- Contact form that opens the visitor's email app addressed to `info@janddgeneral.com`
+- Contact form that opens the visitor's email app addressed to `info@jandgeneraltrading.com`
 - No backend or database required
 
 ## Tech Stack
@@ -73,21 +73,20 @@ jandd-general-trading/
 | Contact details | `src/pages/Contact/Contact.jsx`, `src/components/Footer/Footer.jsx` |
 | Site title & meta description | `index.html` |
 
-## Contact Details and Placeholders
+## Contact Details
 
 The site currently uses these values:
 
-- **Email:** info@janddgeneral.com
-- **Phone:** +211 XXX XXX XXX (placeholder)
+- **Email:** info@jandgeneraltrading.com
+- **Phone:** +211929666637
 - **Address:** Juba, South Sudan (city-level placeholder)
 - **Statistics:** placeholder figures (10+ years, 500+ deliveries, 200+ clients)
 
+## Setting Up info@jandgeneraltrading.com
 
-## Setting Up info@janddgeneral.com
+The email address and phone number are wired into the site, but the domain and mailbox still need to be set up with a registrar and email provider. `jandgeneraltrading.com` was unregistered at the time of this check, so it should be purchased before launch.
 
-The email address is wired into the site, but an actual mailbox must be created with a domain registrar and email provider. `janddgeneral.com` was unregistered when this project was built, so it needs to be purchased first.
-
-1. **Register the domain** `janddgeneral.com` with a registrar such as Namecheap, Cloudflare, or GoDaddy.
+1. **Register the domain** `jandgeneraltrading.com` with a registrar such as Namecheap, Cloudflare, or GoDaddy.
 2. **Choose an email provider:**
    - **Zoho Mail** — has a free plan for custom domains
    - **Google Workspace** — paid, familiar Gmail interface
@@ -98,7 +97,7 @@ The email address is wired into the site, but an actual mailbox must be created 
    - MX: `mx3.zoho.com` (priority 50)
    - TXT (SPF): `v=spf1 include:zoho.com ~all`
    - TXT (DKIM): the value provided in the Zoho admin console
-4. **Create the mailbox** `info@janddgeneral.com` in the provider's admin console.
+4. **Create the mailbox** `info@jandgeneraltrading.com` in the provider's admin console.
 5. **Test** by sending and receiving a message from another account.
 
 > Email hosting and DNS changes cannot be completed from this codebase alone; they require access to the domain registrar and email provider account.

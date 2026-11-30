@@ -85,7 +85,7 @@ function Contact() {
 
     // Open the visitor's email app after the success state renders.
     setTimeout(() => {
-      window.location.href = `mailto:info@janddgeneral.com?subject=${subject}&body=${body}`
+      window.location.href = `mailto:info@jandgeneraltrading.com?subject=${subject}&body=${body}`
     }, 100)
 
     setTimeout(() => {
@@ -143,7 +143,7 @@ function Contact() {
                 <div>
                   <h3>Phone Numbers</h3>
                   <p>
-                    <a href="tel:+211000000000">+211 XXX XXX XXX</a>
+                    <a href="tel:+211929666637">+211929666637</a>
                   </p>
                 </div>
               </div>
@@ -155,7 +155,7 @@ function Contact() {
                 <div>
                   <h3>Email Address</h3>
                   <p>
-                    <a href="mailto:info@janddgeneral.com">info@janddgeneral.com</a>
+                    <a href="mailto:info@jandgeneraltrading.com">info@jandgeneraltrading.com</a>
                   </p>
                 </div>
               </div>
@@ -197,7 +197,7 @@ function Contact() {
                 {submitted && (
                   <div className="success-message">
                     Thank you! Your email app should open with the message ready to send. 
-                    You can also email us directly at info@janddgeneral.com.
+                    You can also email us directly at info@jandgeneraltrading.com.
                   </div>
                 )}
 
@@ -242,7 +242,7 @@ function Contact() {
                         value={formData.phone}
                         onChange={handleChange}
                         className={`form-input ${errors.phone ? 'error' : ''}`}
-                        placeholder="+211 XXX XXX XXX"
+                        placeholder="+211929666637"
                       />
                       {errors.phone && <span className="error-text">{errors.phone}</span>}
                     </div>

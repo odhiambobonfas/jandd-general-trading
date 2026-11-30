@@ -56,8 +56,8 @@ function Footer() {
             <h4>Contact Info</h4>
             <ul className="contact-info">
               <li>Juba, South Sudan</li>
-              <li><a href="tel:+211000000000">+211 XXX XXX XXX</a></li>
-              <li><a href="mailto:info@janddgeneral.com">info@janddgeneral.com</a></li>
+              <li><a href="tel:+211929666637">+211929666637</a></li>
+              <li><a href="mailto:info@jandgeneraltrading.com">info@jandgeneraltrading.com</a></li>
               <li>Mon - Fri: 8am - 5pm</li>
               <li>Sat: By appointment</li>
             </ul>
