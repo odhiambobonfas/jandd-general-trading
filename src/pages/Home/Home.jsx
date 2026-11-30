@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import HeroSection from '../../components/HeroSection/HeroSection'
 import Button from '../../components/UI/Button'
 import ServiceCard from '../../components/ServiceCard/ServiceCard'
+import RecentProjects from '../../components/RecentProjects/RecentProjects'
 import BlogCard from '../../components/BlogCard/BlogCard'
 import { services } from '../../data/services'
 import { blogPosts } from '../../data/blogPosts'
@@ -121,6 +122,8 @@ function Home() {
           </div>
         </div>
       </section>
+
+      <RecentProjects />
 
       {/* Team Section */}
       <section className="section team-home-section">

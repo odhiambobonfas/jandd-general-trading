@@ -1,5 +1,6 @@
 import PageHeader from '../../components/PageHeader/PageHeader'
 import ServiceCard from '../../components/ServiceCard/ServiceCard'
+import RecentProjects from '../../components/RecentProjects/RecentProjects'
 import { services } from '../../data/services'
 import './Services.css'
 
@@ -103,6 +104,8 @@ function Services() {
           </div>
         </div>
       </section>
+
+      <RecentProjects />
     </div>
   )
 }

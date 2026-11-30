@@ -9,6 +9,7 @@ The website uses local content and runs without a backend. Content is managed in
 - Responsive home, about, services, team, insights, and contact pages
 - Import & export, wholesale distribution, procurement, logistics, commodity trading, and construction material service sections
 - Trading-focused imagery, logo, and service icons
+- Recent projects section with completed work for DPOC and Juba International Airport
 - Local article/blog system with categories and related posts
 - Contact form that opens the visitor's email app addressed to `info@janddgeneral.com`
 - No backend or database required
@@ -68,6 +69,7 @@ jandd-general-trading/
 | Services | `src/data/services.js` |
 | Team members | `src/data/team.js` |
 | Articles / insights | `src/data/blogPosts.js` |
+| Recent projects | `src/data/projects.js` |
 | Home page copy | `src/pages/Home/Home.jsx` |
 | About page copy | `src/pages/About/About.jsx` |
 | Contact details | `src/pages/Contact/Contact.jsx`, `src/components/Footer/Footer.jsx` |
